@@ -1,0 +1,6 @@
+{
+  "name": "Family Finance",
+  "description": "A Middle-Class Family Budget and Financial Planner featuring 50/30/20 rule tracking, emergency fund calculator, investment advisory, savings schemes, tax reports, and personalized AI advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
